@@ -8,22 +8,26 @@ export default async function Page() {
   const data = profile.data;
   return (
     <>
-      <Hero
-        name={data.name}
-        intro={data.intro}
-        location={data.location}
-        github={data.github}
-        linkedin={data.linkedin}
-      />
-      <Sections
-        about={data.about}
-        projects={data.projects}
-        experience={data.experience}
-        skills={data.skills}
-        email={data.email}
-        github={data.github}
-        linkedin={data.linkedin}
-      />
+      <div className="area">
+        <div className="circles">
+          <Hero
+            name={data.name}
+            intro={data.intro}
+            location={data.location}
+            github={data.github}
+            linkedin={data.linkedin}
+          />
+          <Sections
+            about={data.about}
+            projects={data.projects}
+            experience={data.experience}
+            skills={data.skills}
+            email={data.email}
+            github={data.github}
+            linkedin={data.linkedin}
+          />
+        </div>
+      </div>
     </>
   );
 }
