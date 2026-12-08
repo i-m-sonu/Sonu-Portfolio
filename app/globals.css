@@ -22,10 +22,11 @@
   --muted: #1b1b1b;
   --muted-foreground: #aaa8a3;
   --border: #363532;
-  --radius: 0;
+  --radius: 20px;
 }
 * {
   box-sizing: border-box;
+  border-radius: 20px;
 }
 html {
   scroll-behavior: smooth;
@@ -127,7 +128,7 @@ a:focus-visible {
 .eyebrow-line {
   width: 32px;
   height: 2px;
-  background: var(--primary);
+  /* background: var(--primary); */
 }
 .japanese,
 .section-jp {
