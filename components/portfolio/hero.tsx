@@ -34,7 +34,7 @@ export function Hero({ name, intro, location, github, linkedin }: HeroProps) {
           <div className="hero-copy">
             <div className="eyebrow">
               <span className="eyebrow-line" /> NAMASTE, WORLD{" "}
-              <span className="japanese">こんにちは世界</span>
+              {/* <span className="japanese">こんにちは世界</span> */}
             </div>
             <p className="hero-pre">
               CODING <span>/</span> CREATIVE THINKER
