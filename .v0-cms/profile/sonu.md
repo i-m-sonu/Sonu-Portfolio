@@ -24,7 +24,7 @@ projects:
     description: A web platform exploring disaster management, supply chain coordination, and weather-informed planning.
     tech: Web Development · Weather Prediction
 experience:
-  - role: Associate Strategic Consultant
+  - role: Associate
     company: Consultadd Public Services Pvt. Ltd.
     date: Sep 2025 — Mar 2026
     description: Evaluated AI-generated responses through prompt-based testing, validated outputs against requirements, and documented findings in structured reports.
